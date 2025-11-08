@@ -1,6 +1,4 @@
-Program zawiera implementacja prostego chatbota, korzystającego z regex. 
-Aby uruchimić program wystarczy wpisać:
-
-python main.py
+# Eliza
+The program includes an implementation of a simple chatbot that uses regular expressions.
 
 
